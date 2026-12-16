@@ -66,7 +66,7 @@ export const teams: Team[] = [
     },
     members: [
       { src: "/images/mark1.jpg", name: "Ben George Simon <br/> (Co-Lead)" },
-      { src: "/images/mark2.png", name: "Avanthika S" },
+      { src: "/images/mark2.jpg", name: "Avanthika S" },
       // { src: "/images/mark3.webp", name: "Alina Mary John" },
     ],
   },
