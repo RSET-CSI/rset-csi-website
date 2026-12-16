@@ -31,77 +31,78 @@ export const teams: Team[] = [
   {
     name: "Core Team",
     members: [
-      { src: "/images/c1.webp", name: "President<br />Nikitha Sarah John" },
+      { src: "/images/c1.webp", name: "President<br />Gayathri Binoj" },
       {
         src: "/images/c2.webp",
-        name: "Vice President<br />David J Puthusserry",
+        name: "Vice President<br />Abhishek Joby",
       },
-      { src: "/images/c3.webp", name: "Secretary<br />Theresa Jose" },
+      { src: "/images/c3.webp", name: "Secretary<br />Ayyappadas S" },
       {
         src: "/images/c4.webp",
-        name: "Joint Secretary<br />Jala Vishwa Keerthi",
+        name: "Joint Secretary<br />Fathima Naja",
       },
       { src: "/images/c5.webp", name: "Treasurer<br />Suraj Panickar" },
+      { src: "/images/c6.webp", name: "Executive Coordinator<br />Vishnu M P<br />" }
     ],
   },
   {
     name: "Technical Team",
     lead: {
       src: "/images/techlead.webp",
-      name: "George <br />Emmanuel Thomas<br /> ( Lead )",
+      name: "George <br />Soorya Das K S<br /> ( Lead )",
     },
     members: [
-      { src: "/images/tech1.webp", name: "Geevarghese Regi" },
-      { src: "/images/tech2.webp", name: "Abhishek Joby" },
-      { src: "/images/tech3.webp", name: "Soorya Das K S" },
-      { src: "/images/tech4.webp", name: "K J Theophene Xavier Lynn" },
+      { src: "/images/tech1.webp", name: "Riyan Raz<br/> (Co-Lead)" },
+      // { src: "/images/tech2.webp", name: "Abhishek Joby" },
+      // { src: "/images/tech3.webp", name: "Soorya Das K S" },
+      // { src: "/images/tech4.webp", name: "K J Theophene Xavier Lynn" },
     ],
   },
   {
     name: "Marketing Team",
     lead: {
-      src: "/images/marklead.webp",
-      name: "Sagar S Korattiyil<br /> ( Lead )",
+      src: "/images/marklead.jpg",
+      name: "Alina Mary John<br /> ( Lead )",
     },
     members: [
-      { src: "/images/mark1.webp", name: "Lanet Varghese" },
-      { src: "/images/mark2.webp", name: "Darin Tony" },
-      { src: "/images/mark3.webp", name: "Alina Mary John" },
+      { src: "/images/mark1.jpg", name: "Ben George Simon <br/> (Co-Lead)" },
+      { src: "/images/mark2.png", name: "Avanthika S" },
+      // { src: "/images/mark3.webp", name: "Alina Mary John" },
     ],
   },
   {
     name: "Operations Team",
-    lead: { src: "/images/oplead.webp", name: "Janet Eldho<br /> ( Lead )" },
+    lead: { src: "/images/oplead.jpg", name: "Aron Varghese John<br /> ( Lead )" },
     members: [
-      { src: "/images/op1.webp", name: "Gayathri Binoj" },
-      { src: "/images/op2.webp", name: "Sneha Phinoo" },
-      { src: "/images/op3.webp", name: "Colin Pradeep" },
-      { src: "/images/op4.webp", name: "Aron Varghese John" },
+      { src: "/images/op1.jpg", name: "Sneha Phinoo<br/>(Co-Lead)" },
+      { src: "/images/op2.jpeg", name: "Jovit Jerry" },
+      { src: "/images/op3.jpg", name: "Elizabeth Joby" },
+      { src: "/images/op4.jpg", name: "Lanet Varghese" },
     ],
   },
   {
     name: "Documentation Team",
     lead: {
-      src: "/images/doclead.webp",
-      name: "Eby J Kavungal<br /> ( Lead )",
+      src: "/images/doclead.jpg",
+      name: "Aaafiya Shameer<br /> ( Lead )",
     },
     members: [
-      { src: "/images/doc1.webp", name: "Elin Maria Sabu" },
-      { src: "/images/doc2.webp", name: "Aafiya Shameer" },
-      { src: "/images/doc3.webp", name: "Fathima Naja" },
+      { src: "/images/doc1.jpg", name: "June Maria Sudhil<br/> (Co-Lead)" },
+      { src: "/images/doc2.jpg", name: "Anjali Shaju" },
+      // { src: "/images/doc3.webp", name: "Fathima Naja" },
     ],
   },
   {
     name: "Creative Team",
     lead: {
-      src: "/images/crlead.webp",
-      name: "Jose Chemmanoor<br /> ( Lead )",
+      src: "/images/crlead.jpg",
+      name: "Sreya Raj<br /> ( Lead )",
     },
     members: [
-      { src: "/images/cr1.webp", name: "Vishnu M P" },
-      { src: "/images/cr2.webp", name: "Kripa Ann John" },
-      { src: "/images/cr3.webp", name: "Sreya Raj" },
-      { src: "/images/cr4.webp", name: "Cyriac James Boby" },
+      { src: "/images/cr1.jpg", name: "Kripa Ann John<br/> (Co-Lead)" },
+      { src: "/images/cr2.jpg", name: "Vaishnavi Dev" },
+      { src: "/images/cr3.jpg", name: "Krishna Priya K R" },
+      // { src: "/images/cr4.webp", name: "Cyriac James Boby" },
     ],
   },
   {
