@@ -84,7 +84,7 @@ export const teams: Team[] = [
     name: "Documentation Team",
     lead: {
       src: "/images/doclead.jpg",
-      name: "Aaafiya Shameer<br /> ( Lead )",
+      name: "Aafiya Shameer<br /> ( Lead )",
     },
     members: [
       { src: "/images/doc1.jpg", name: "June Maria Sudhil<br/> (Co-Lead)" },
