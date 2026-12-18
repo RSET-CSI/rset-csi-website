@@ -49,7 +49,7 @@ export const teams: Team[] = [
     name: "Technical Team",
     lead: {
       src: "/images/techlead.webp",
-      name: "George <br />Soorya Das K S<br /> ( Lead )",
+      name: "Soorya Das K S<br /> ( Lead )",
     },
     members: [
       { src: "/images/tech1.webp", name: "Riyan Raz<br/> (Co-Lead)" },
